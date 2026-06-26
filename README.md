@@ -1,2 +1,16 @@
-# cloud-webapp-deployment
-A cloud deployment project demonstrating how to deploy a full-stack web application with production configuration, deployment scripts, cloud infrastructure setup, and secure environment management using modern cloud platforms.
+# Cloud Web Application Deployment
+
+Deployment-ready template for a full-stack application.
+
+## Repository
+cloud-webapp-deployment
+
+## Description
+A cloud deployment project demonstrating production configuration, deployment scripts, and secure environment management.
+
+## Difficulties Faced
+- Configuring environment variables
+- Debugging deployment issues
+- Connecting production database
+- Managing dependencies
+- Handling production configuration
